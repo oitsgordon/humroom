@@ -1,0 +1,14 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#2a0f05;font:400 17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:#ff7435;padding:28px max(20px,calc(50vw - 330px)) 0;overflow:hidden}
+header a{color:inherit;font-weight:700;text-decoration:none}
+h1{font-size:clamp(36px,8vw,52px);line-height:1.05;letter-spacing:-.03em;margin:26px 0 8px;font-weight:800}
+header p{margin:0}
+header svg{display:block;width:100vw;margin-left:calc(50% - 50vw);height:90px}
+main{max-width:700px;margin:0 auto;padding:12px 20px 56px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:34px 0 6px;font-weight:800}
+p,ul{margin:0 0 12px}ul{padding-left:22px}li{margin-bottom:6px}
+main a,footer a{color:#2233b8;text-underline-offset:3px}
+footer{background:#2233b8;color:#fff;padding:22px max(20px,calc(50vw - 330px))}footer a{color:#fff;margin-right:20px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
